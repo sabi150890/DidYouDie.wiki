@@ -9,6 +9,7 @@ We want to showcase our Roadmap here, in case we forget our soon to be features.
 - Add funny sound effect each time you die (think about copyright here)
 - Add sound options, to choose custom sounds 
 - Color-Picker to change color & reset to red as default color 
+- Death specific roasts
 
 Funny ideas for more slogan lines: 
 -  Mrrglglll Mrgggrlrlgrl
