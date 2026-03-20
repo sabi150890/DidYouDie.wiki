@@ -18,5 +18,5 @@ Funny ideas for more slogan lines:
 
 
 Further Addon ideas: 
-DID YOU PULL?!
-Lap Counter
+- DID YOU PULL?!
+- Lap Counter
