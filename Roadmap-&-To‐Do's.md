@@ -2,7 +2,6 @@ Hi this is our Wiki for the DidYouDie?! WoW Addon. An Addon made for our beloved
 
 We want to showcase our Roadmap here, in case we forget our soon to be features. 
 
-- Add automatic packaging with git webhooks to curseforge https://support.curseforge.com/support/solutions/articles/9000197281-automatic-packaging#Configuring-the-Repository-Webhook-on-GitHub-or-Bitbucket
 - Add instance based death counter (second death counter, instance based and summary for bosses e.g. for raids as separate statistic)
 - Fix taunt lines
 - Maybe add english translations
