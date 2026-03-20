@@ -13,3 +13,10 @@ We want to showcase our Roadmap here, in case we forget our soon to be features.
 
 Funny ideas for more slogan lines: 
 -  Mrrglglll Mrgggrlrlgrl
+
+
+
+
+Further Addon ideas: 
+DID YOU PULL?!
+Lap Counter
