@@ -5,7 +5,7 @@ We want to showcase our Roadmap here, in case we forget our soon to be features.
 - Add instance based death counter (second death counter, instance based and summary for bosses e.g. for raids as separate statistic)
 - Fix taunt lines
 - Maybe add english translations
-- Add funny sound effect each time you die (think about copyright here)
+- Add funny sound effect each time you die (think about copyright here) (MAN! Schlag auf Tisch, etc.)
 - Add sound options, to choose custom sounds 
 - Color-Picker to change color & reset to red as default color 
 - Death specific message x Death specific roast
